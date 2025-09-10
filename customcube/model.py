@@ -1,0 +1,67 @@
+import torch
+import torch.nn as nn
+
+class LinearBlock(nn.Module):
+    """
+    Linear layer with ReLU and BatchNorm
+    """
+    def __init__(self, input_prev, embed_dim):
+        super(LinearBlock, self).__init__()
+        self.fc = nn.Linear(input_prev, embed_dim)
+        self.relu = nn.ReLU()
+        self.bn = nn.BatchNorm1d(embed_dim)
+
+    def forward(self, inputs):
+        x = inputs
+        x = self.fc(x)
+        x = self.relu(x)
+        x = self.bn(x)
+        return x
+
+class ResidualBlock(nn.Module):
+    """
+    Residual block with two linear layers
+    """
+    def __init__(self, embed_dim):
+        super(ResidualBlock, self).__init__()
+        self.layers = nn.ModuleList([
+            LinearBlock(embed_dim, embed_dim),
+            LinearBlock(embed_dim, embed_dim)
+        ])
+
+    def forward(self, inputs):
+        x = inputs
+        for layer in self.layers:
+            x = layer(x)
+        x += inputs # skip-connection
+        return x
+
+
+
+
+class Model(nn.Module):
+    """
+    Fixed architecture following DeepCubeA.
+    """
+    def __init__(self, input_dim=324, output_dim=12):
+        super(Model, self).__init__()
+        self.input_dim = input_dim
+        self.embedding = LinearBlock(input_dim, 5000)
+        self.layers = nn.ModuleList([
+            LinearBlock(5000,1000),
+            ResidualBlock(1000),
+            ResidualBlock(1000),
+            ResidualBlock(1000),
+            ResidualBlock(1000)
+        ])
+        self.output = nn.Linear(1000, output_dim)
+
+    def forward(self, inputs):
+        # int indices => float one-hot vectors
+        x = nn.functional.one_hot(inputs, num_classes=6).to(torch.float)
+        x = x.reshape(-1, self.input_dim)
+        x = self.embedding(x)
+        for layer in self.layers:
+            x = layer(x)
+        logits = self.output(x)
+        return logits

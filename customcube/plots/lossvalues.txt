@@ -1,0 +1,367 @@
+
+default_k0_4000steps_run1 Final loss: 1.562108
+
+default_k0_4000steps_run2 Final loss: 1.572078
+
+default_k0_4000steps_run3 Final loss: 1.564788
+
+default_k2_4000steps_run1 Final loss: 1.733476
+
+default_k2_4000steps_run2 Final loss: 1.721008
+
+default_k2_4000steps_run3 Final loss: 1.729674
+
+default_k4_4000steps_run1 Final loss: 1.881201
+
+default_k4_4000steps_run2 Final loss: 1.873379
+
+default_k4_4000steps_run3 Final loss: 1.887365
+
+default_k6_4000steps_run1 Final loss: 2.026354
+
+default_k6_4000steps_run2 Final loss: 2.013588
+
+default_k6_4000steps_run3 Final loss: 2.023764
+
+default_k8_4000steps_run1 Final loss: 2.147974
+
+default_k8_4000steps_run2 Final loss: 2.155547
+
+default_k8_4000steps_run3 Final loss: 2.162786
+
+default_k10_4000steps_run1 Final loss: 2.298866
+
+default_k10_4000steps_run2 Final loss: 2.299049
+
+default_k10_4000steps_run3 Final loss: 2.304131
+
+default_k12_4000steps_run1 Final loss: 2.380195
+
+default_k12_4000steps_run2 Final loss: 2.386967
+
+default_k12_4000steps_run3 Final loss: 2.381713
+
+default_k14_4000steps_run1 Final loss: 2.433265
+
+default_k14_4000steps_run2 Final loss: 2.433123
+
+default_k14_4000steps_run3 Final loss: 2.426928
+
+default_k16_4000steps_run1 Final loss: 2.465679
+
+default_k16_4000steps_run2 Final loss: 2.471089
+
+default_k16_4000steps_run3 Final loss: 2.462444
+
+default_k18_4000steps_run1 Final loss: 2.486126
+
+default_k18_4000steps_run2 Final loss: 2.485768
+
+default_k18_4000steps_run3 Final loss: 2.485482
+
+default_k20_4000steps_run1 Final loss: 2.487633
+
+default_k20_4000steps_run2 Final loss: 2.490418
+
+default_k20_4000steps_run3 Final loss: 2.492844
+
+pll_k0_100steps_run0 Final loss: 1.890706
+
+pll_k0_100steps_run0 Final loss: 1.888813
+
+pll_k0_100steps_run0 Final loss: 1.887689
+
+pll_k0_4000steps_run1 Final loss: 1.648145
+
+oll_k0_4000steps_run1 Final loss: 1.713751
+
+onel_k0_4000steps_run1 Final loss: 1.826187
+
+cross_k0_4000steps_run1 Final loss: 2.147078
+
+cross_k0_10000steps_run1 Final loss: 2.183836
+
+cross_k0_10000steps_run2 Final loss: 2.188214
+
+cross_k0_10000steps_run3 Final loss: 2.205588
+
+cross_k0_10000steps_run4 Final loss: nan
+
+cross_k0_10000steps_run5 Final loss: 2.196857
+
+onel_k0_10000steps_run1 Final loss: 1.863199
+
+onel_k0_10000steps_run2 Final loss: 2.390381
+
+onel_k0_10000steps_run3 Final loss: 1.863901
+
+onel_k0_10000steps_run4 Final loss: 1.865534
+
+cross_k0_5000steps_run6 Final loss: 2.177362
+
+cross_k0_5000steps_run7 Final loss: 2.177746
+
+oll_k0_10000steps_run1 Final loss: 1.733102
+
+oll_k0_10000steps_run2 Final loss: 1.726708
+
+oll_k0_10000steps_run3 Final loss: 1.732682
+
+oll_k0_10000steps_run4 Final loss: 1.756338
+
+oll_k0_10000steps_run5 Final loss: 1.725900
+
+cross_k0_5000steps_run1 Final loss: 2.175492
+
+cross_k0_5000steps_run2 Final loss: 2.187272
+
+cross_k0_5000steps_run3 Final loss: 2.196917
+
+cross_k0_5000steps_run4 Final loss: 2.180447
+
+cross_k0_5000steps_run5 Final loss: 2.194741
+
+onel_k0_5000steps_run1 Final loss: 1.859900
+
+onel_k0_5000steps_run2 Final loss: 1.851374
+
+onel_k0_5000steps_run3 Final loss: 1.861551
+
+onel_k0_5000steps_run4 Final loss: 1.862391
+
+onel_k0_5000steps_run5 Final loss: 1.854715
+
+oll_k0_5000steps_run1 Final loss: 1.720042
+
+oll_k0_5000steps_run2 Final loss: 1.718064
+
+oll_k0_5000steps_run3 Final loss: 1.723805
+
+oll_k0_5000steps_run4 Final loss: 1.735680
+
+oll_k0_5000steps_run5 Final loss: 1.708516
+
+pll_k0_5000steps_run1 Final loss: 1.658978
+
+pll_k0_5000steps_run2 Final loss: 1.667124
+
+pll_k0_5000steps_run3 Final loss: 1.646706
+
+pll_k0_5000steps_run4 Final loss: 1.661183
+
+pll_k0_5000steps_run5 Final loss: 1.659917
+
+default_k0_5000steps_run1 Final loss: 1.561147
+
+default_k0_5000steps_run2 Final loss: 1.550396
+
+default_k0_5000steps_run3 Final loss: 1.554489
+
+default_k0_5000steps_run4 Final loss: 1.555622
+
+default_k0_5000steps_run5 Final loss: 1.556124
+
+default_k2_5000steps_run1 Final loss: 1.715008
+
+default_k2_5000steps_run2 Final loss: 1.713956
+
+default_k2_5000steps_run3 Final loss: 1.718240
+
+default_k2_5000steps_run4 Final loss: 1.714225
+
+default_k2_5000steps_run5 Final loss: 1.718970
+
+default_k4_5000steps_run1 Final loss: 1.869576
+
+default_k4_5000steps_run2 Final loss: 1.867212
+
+default_k4_5000steps_run3 Final loss: 1.870190
+
+default_k4_5000steps_run4 Final loss: 1.872947
+
+default_k4_5000steps_run5 Final loss: 1.876758
+
+default_k6_5000steps_run1 Final loss: 2.046622
+
+default_k6_5000steps_run2 Final loss: 2.055433
+
+default_k6_5000steps_run3 Final loss: 2.029151
+
+default_k6_5000steps_run4 Final loss: 2.030607
+
+default_k6_5000steps_run5 Final loss: 2.020089
+
+default_k8_5000steps_run1 Final loss: 2.197840
+
+default_k8_5000steps_run2 Final loss: 2.194899
+
+default_k8_5000steps_run3 Final loss: 2.190289
+
+default_k8_5000steps_run4 Final loss: 2.156770
+
+default_k8_5000steps_run5 Final loss: 2.191401
+
+default_k10_5000steps_run1 Final loss: 2.289616
+
+default_k10_5000steps_run2 Final loss: 2.306612
+
+default_k10_5000steps_run3 Final loss: 2.297976
+
+default_k10_5000steps_run4 Final loss: 2.284267
+
+default_k10_5000steps_run5 Final loss: 2.296981
+
+default_k12_5000steps_run1 Final loss: 2.368510
+
+default_k12_5000steps_run2 Final loss: 2.374758
+
+default_k12_5000steps_run3 Final loss: 2.367235
+
+default_k12_5000steps_run4 Final loss: 2.380443
+
+default_k12_5000steps_run5 Final loss: 2.375906
+
+default_k14_5000steps_run1 Final loss: 2.423920
+
+default_k14_5000steps_run2 Final loss: 2.444832
+
+default_k14_5000steps_run3 Final loss: 2.425843
+
+default_k14_5000steps_run4 Final loss: 2.424969
+
+default_k14_5000steps_run5 Final loss: 2.424816
+
+default_k16_5000steps_run1 Final loss: 2.462311
+
+default_k16_5000steps_run2 Final loss: 2.459383
+
+default_k16_5000steps_run3 Final loss: 2.462054
+
+default_k16_5000steps_run4 Final loss: 2.463790
+
+default_k16_5000steps_run5 Final loss: 2.466722
+
+default_k18_5000steps_run1 Final loss: 2.484881
+
+default_k18_5000steps_run2 Final loss: 2.486936
+
+default_k18_5000steps_run3 Final loss: 2.486117
+
+default_k18_5000steps_run4 Final loss: 2.486942
+
+default_k18_5000steps_run5 Final loss: 2.485518
+
+default_k20_5000steps_run1 Final loss: 2.488766
+
+default_k20_5000steps_run2 Final loss: 2.489022
+
+default_k20_5000steps_run3 Final loss: 2.494160
+
+default_k20_5000steps_run4 Final loss: 2.487303
+
+default_k20_5000steps_run5 Final loss: 2.495314
+
+default_k6_5000steps_run6 Final loss: 2.014956
+
+default_k6_5000steps_run7 Final loss: 2.023414
+
+default_k6_5000steps_run8 Final loss: 2.049930
+
+default_k0_3000steps_run4 Final loss: 1.592335
+
+default_k0_3000steps_run5 Final loss: 1.588442
+
+default_k2_3000steps_run4 Final loss: 1.751629
+
+default_k2_3000steps_run5 Final loss: 1.754982
+
+default_k4_3000steps_run4 Final loss: 1.903986
+
+default_k4_3000steps_run5 Final loss: 1.891914
+
+default_k6_3000steps_run4 Final loss: 2.045338
+
+default_k6_3000steps_run5 Final loss: 2.042720
+
+default_k8_3000steps_run4 Final loss: 2.173773
+
+default_k8_3000steps_run5 Final loss: 2.174793
+
+default_k10_3000steps_run4 Final loss: 2.291664
+
+default_k10_3000steps_run5 Final loss: 2.313769
+
+default_k12_3000steps_run4 Final loss: 2.394856
+
+default_k12_3000steps_run5 Final loss: 2.397699
+
+default_k14_3000steps_run4 Final loss: 2.434837
+
+default_k14_3000steps_run5 Final loss: 2.439345
+
+default_k16_3000steps_run4 Final loss: 2.467414
+
+default_k16_3000steps_run5 Final loss: 2.470913
+
+default_k18_3000steps_run4 Final loss: 2.481896
+
+default_k18_3000steps_run5 Final loss: 2.484760
+
+default_k20_3000steps_run4 Final loss: 2.488459
+
+default_k20_3000steps_run5 Final loss: 2.488312
+
+default_k0_3000steps_run1 Final loss: 1.586005
+
+default_k9_3000steps_run1 Final loss: 2.235755
+
+default_k9_3000steps_run2 Final loss: 2.239021
+
+default_k9_3000steps_run3 Final loss: 2.232181
+
+default_k9_3000steps_run4 Final loss: 2.238213
+
+default_k9_3000steps_run5 Final loss: 2.240049
+
+default_k11_3000steps_run1 Final loss: 2.356175
+
+default_k11_3000steps_run2 Final loss: 2.354184
+
+default_k11_3000steps_run3 Final loss: 2.385403
+
+default_k11_3000steps_run4 Final loss: 2.348605
+
+default_k11_3000steps_run5 Final loss: 2.387021
+
+default_k5_5000steps_run1 Final loss: 1.956190
+
+default_k5_5000steps_run2 Final loss: 1.947173
+
+default_k5_5000steps_run3 Final loss: 1.951489
+
+default_k5_5000steps_run4 Final loss: 1.942442
+
+default_k5_5000steps_run5 Final loss: 1.944299
+
+default_k7_5000steps_run1 Final loss: 2.089508
+
+default_k7_5000steps_run2 Final loss: 2.108540
+
+default_k7_5000steps_run3 Final loss: 2.094880
+
+default_k7_5000steps_run4 Final loss: 2.107431
+
+default_k7_5000steps_run5 Final loss: 2.076454
+
+default_k9_5000steps_run1 Final loss: 2.257527
+
+default_k9_5000steps_run2 Final loss: 2.242181
+
+default_k9_5000steps_run3 Final loss: 2.252203
+
+default_k9_5000steps_run4 Final loss: 2.257503
+
+default_k9_5000steps_run5 Final loss: 2.245696
+
+default_k6_5000steps_run5 Final loss: 2.040601
+
